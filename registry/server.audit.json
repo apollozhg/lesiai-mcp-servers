@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cn.lesiai/lesiai-audit",
+  "title": "LesiAI Audit",
+  "description": "Website AI visibility audit with free reader and Pro technical reports. Read-only; Bearer API key.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.lesiai.cn/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lesiai.cn/api/v1/mcp/audit",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (format: Bearer <key>). Get a free key at https://www.lesiai.cn/mcp/get-key/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
