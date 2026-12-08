@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cn.lesiai/lesiai-insight",
   "title": "LesiAI Insight",
-  "description": "Chinese company search, industry benchmarks and policy lookup. Free monthly quota; Bearer API key.",
-  "version": "1.2.0",
+  "description": "Structured data on 200,000+ curated Chinese websites: companies, benchmarks, policies.",
+  "version": "1.3.0",
   "websiteUrl": "https://www.lesiai.cn/mcp/",
   "remotes": [
     {
