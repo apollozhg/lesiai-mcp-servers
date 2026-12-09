@@ -21,7 +21,7 @@ Both servers expose **read-only** tools. Results are technical or research refer
 **Insight**
 
 - `search_entities` — company records from a curated database of 200,000+ verified Chinese websites, with AI scores and public business contacts where published.
-- `get_industry_benchmark` — sample size, average, median, pass rate, leaders and common defects for an industry.
+- `get_industry_benchmark` — sample size, average, median, min/max score and top/bottom five companies for an industry.
 - `search_policies` — structured subsidy and industrial policy records with application deadlines.
 
 ## Quick start
