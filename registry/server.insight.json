@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "cn.lesiai/lesiai-insight",
-  "title": "LesiAI Insight",
-  "description": "Structured data on 200,000+ curated Chinese websites: companies, benchmarks, policies.",
-  "version": "1.3.0",
+  "name": "cn.lesiai/fast-to-china-insight",
+  "title": "Lesiai Fast to China · Insight",
+  "description": "Structured data on 200,000+ Chinese sites: companies, benchmarks, policies, paid data packages.",
+  "version": "1.4.0",
   "websiteUrl": "https://www.lesiai.cn/mcp/",
   "remotes": [
     {
