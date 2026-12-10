@@ -1,12 +1,12 @@
-# LesiAI MCP Servers
+# Lesiai Fast to China MCP Servers
 
 Hosted, read-only Model Context Protocol servers operated by [LesiAI (乐丝科技)](https://www.lesiai.cn/mcp/).
 All endpoints use **Streamable HTTP** transport and API-key authentication — no local install required.
 
 | Server | Endpoint | Purpose |
 | --- | --- | --- |
-| LesiAI Audit | `https://api.lesiai.cn/api/v1/mcp/audit` | Rule-based AI visibility scoring and repair reports |
-| LesiAI Insight | `https://api.lesiai.cn/api/v1/mcp/insight` | Structured Chinese company, benchmark and policy data |
+| Lesiai Fast to China · Audit | `https://api.lesiai.cn/api/v1/mcp/audit` | Rule-based AI visibility scoring and repair reports |
+| Lesiai Fast to China · Insight | `https://api.lesiai.cn/api/v1/mcp/insight` | Structured Chinese company, benchmark and policy data |
 
 Both servers expose **read-only** tools. Results are technical or research references only.
 
@@ -22,6 +22,9 @@ Both servers expose **read-only** tools. Results are technical or research refer
 
 - `search_entities` — company records from a curated database of 200,000+ verified Chinese websites, with AI scores and public business contacts where published.
 - `get_industry_benchmark` — sample size, average, median, min/max score and top/bottom five companies for an industry.
+- `get_industry_package` — free industry brief plus a Creem checkout link for the paid data package; no API points are charged.
+- `search_global_sites` — size the overseas site pool by country, industry, tech stack and queue; returns aggregates and up to 20 sample sites, never the full list.
+- `get_global_benchmark` — overseas score distribution with mean, median, P25/P75/P90, defect rate and sample coverage; aggregates only.
 - `search_policies` — structured subsidy and industrial policy records with application deadlines.
 
 ## Quick start
@@ -32,7 +35,7 @@ Both servers expose **read-only** tools. Results are technical or research refer
 ```json
 {
   "mcpServers": {
-    "lesiai-audit": {
+    "cn.lesiai/fast-to-china-audit": {
       "type": "streamable-http",
       "url": "https://api.lesiai.cn/api/v1/mcp/audit",
       "headers": { "Authorization": "Bearer <YOUR_API_KEY>" }
@@ -63,7 +66,7 @@ Additional paid data products are announced on the product page when their serve
 
 ## Registry & directory listings
 
-- Official MCP Registry: `cn.lesiai/lesiai-audit`, `cn.lesiai/lesiai-insight` (published at 1.3.0, verified)
+- Official MCP Registry: `cn.lesiai/fast-to-china-audit` (1.3.0), `cn.lesiai/fast-to-china-insight` (1.4.0)
 - Directory listings (Glama, Arcade, mcpservers.org) are submitted separately; until a listing is live, this repository does not claim one.
 
 ## Links
