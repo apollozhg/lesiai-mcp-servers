@@ -81,3 +81,5 @@ Additional paid data products are announced on the product page when their serve
 ## License
 
 Documentation in this repository is MIT licensed. The servers themselves are hosted services and are not distributed as source code.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/apollozhg-lesiai-mcp-servers-yeg4jw?v=1617a61fada4ff7eac0e1159db6cc96e)](https://m8ven.ai/mcp/apollozhg-lesiai-mcp-servers-yeg4jw?s=readme)
